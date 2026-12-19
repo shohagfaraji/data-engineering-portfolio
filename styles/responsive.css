@@ -1,0 +1,73 @@
+@media (max-width: 1050px) {
+  .navbar { padding: 0 16px; }
+  .navbar nav { justify-content: flex-start; gap: 22px; overflow-x: auto; scrollbar-width: none; }
+  .navbar nav::-webkit-scrollbar { display: none; }
+  .theme-toggle { margin-left: 14px; }
+  .projects-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .skills-row { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .project-footer { align-items: flex-start; flex-direction: column; }
+  .profile-showcase { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .achievements-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .contests-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .education-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 860px) {
+  .activity-header { flex-direction: column; }
+  .activity-actions { width: 100%; }
+  .contact-panel { grid-template-columns: 1fr; }
+  .contact-intro { border-right: 0; border-bottom: 1px solid var(--line); }
+  .education-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 600px) {
+  .navbar { height: 64px; }
+  .navbar nav { gap: 18px; }
+  .navbar nav a { font-size: 12px; }
+  .theme-toggle { width: 36px; height: 36px; }
+  .sections { width: calc(100% - 34px); }
+  .sections section { scroll-margin-top: 64px; }
+  .sections .content-section { padding: 48px 0; }
+  .content-section .section-title { margin-bottom: 36px; }
+  .section-title { width: 100%; min-width: 0; grid-template-columns: 28px minmax(0, 1fr); gap: 11px; }
+  .section-title svg { width: 24px; height: 24px; }
+  .section-title h2 { min-width: 0; overflow-wrap: anywhere; font-size: 28px; }
+  .skills-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .projects-grid { grid-template-columns: 1fr; gap: 16px; }
+  .project-card { border-radius: 18px; }
+  .project-content { padding: 20px; }
+  .project-heading h3 { font-size: 22px; }
+  .project-footer { gap: 18px; }
+  .project-links { width: 100%; justify-content: space-between; }
+  .skill-item { min-height: 112px; }
+  .activity-card { padding: 22px; border-radius: 20px; }
+  .activity-actions { flex-direction: column; }
+  .activity-actions a { justify-content: center; }
+  .activity-stats { grid-template-columns: 1fr; }
+  .activity-stats > div { min-height: 88px; }
+  .heatmap-heading { align-items: flex-start; flex-direction: column; }
+  .year-tabs { width: 100%; }
+  .year-tabs button { flex: 1; min-width: 0; }
+  .heatmap-frame { overflow-x: auto; }
+  .heatmap-frame img { width: 760px; max-width: none; }
+  .profile-showcase { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+  .profile-logo-tile { border-radius: 18px; }
+  .profile-logo-tile svg { width: 50px; height: 50px; }
+  .achievements-grid { grid-template-columns: 1fr; }
+  .contests-grid { grid-template-columns: 1fr; }
+  .education-grid { grid-template-columns: 1fr; }
+  .education-copy { padding: 22px; }
+  .education-copy h3 { font-size: 20px; }
+  .contact-panel { border-radius: 18px; }
+  .contact-intro { padding: 28px 22px 34px; }
+  .contact-intro h3 { margin-top: 26px; font-size: 40px; }
+  .contact-intro > p { font-size: 14px; }
+  .contact-email { max-width: 100%; font-size: 14px; overflow-wrap: anywhere; }
+  .contact-links { padding: 10px 16px; }
+  .contact-links > a, .contact-location { min-height: 66px; padding: 0 6px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}

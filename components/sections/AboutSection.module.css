@@ -1,0 +1,108 @@
+.about[id="about"] {
+  display: block;
+  padding: clamp(38px, 5.6vw, 86px) clamp(0px, 2vw, 32px) clamp(32px, 4vw, 62px);
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(32px, 5vw, 84px);
+}
+
+.specialty {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font: 600 12px/1.5 ui-monospace, monospace;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+
+.specialty::before {
+  content: "";
+  width: 32px;
+  height: 1px;
+  background: currentColor;
+}
+
+.intro h1 {
+  margin: 20px 0 14px;
+  font-size: clamp(54px, 6.8vw, 102px);
+  font-weight: 650;
+  line-height: 1;
+  letter-spacing: -.065em;
+}
+
+.intro h1 em {
+  font-family: Georgia, serif;
+  font-weight: 400;
+  letter-spacing: -.065em;
+}
+
+.role { font-size: clamp(19px, 1.65vw, 26px); line-height: 1.4; }
+.role a { font-weight: 600; }
+.role a:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+.lead, .background p {
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.68;
+}
+
+.lead { margin-top: 20px; max-width: 48ch; }
+
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+.actions a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 10px 17px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 650;
+}
+.actions a:first-child { color: var(--bg); background: var(--text); }
+.actions a:hover { box-shadow: 0 0 0 1px var(--text); }
+
+.portrait { margin: 0; }
+.portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.52;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+.portrait figcaption {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 12px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.portrait figcaption span:last-child { display: inline-flex; align-items: center; gap: 5px; }
+
+.background {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(24px, 5vw, 84px);
+  margin-top: clamp(36px, 4vw, 64px);
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+.background h2 { margin: 0 0 6px; font-size: 18px; font-weight: 650; }
+.background p { max-width: 63ch; margin: 0; }
+
+@media (max-width: 760px) {
+  .about[id="about"] { padding-inline: 0; }
+  .hero, .background { grid-template-columns: 1fr; }
+  .intro h1 { font-size: clamp(50px, 10vw, 72px); }
+  .portrait img { aspect-ratio: 1.85; }
+  .background { gap: 20px; }
+}

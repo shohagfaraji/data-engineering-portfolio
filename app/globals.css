@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: var(--bg);
+  --color-foreground: var(--text);
+  --color-border: var(--line);
+  --color-primary: var(--text);
+  --font-sans: var(--font-sans);
+}
